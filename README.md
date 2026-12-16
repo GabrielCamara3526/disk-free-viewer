@@ -1,2 +1,2 @@
 # disk-free-viewer
-Disk free viewer displays the storage available for all mounted file systems on Linux machines
+A program that reads the remaining filesystem storage on your Linux computer
